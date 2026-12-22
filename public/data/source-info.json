@@ -1,31 +1,31 @@
 {
-  "generatedAt": "2026-12-19T17:24:30.232Z",
-  "upstreamMetadataUrl": "https://raw.githubusercontent.com/ControlNet/wt-data-project.data/928d9fc13446df68b4acdf1b001f15ec610681c6/metadata.json",
-  "upstreamCommit": "928d9fc13446df68b4acdf1b001f15ec610681c6",
-  "upstreamMetadataSha256": "6d55f31b505125d5549d3a645298d729fcf96ac94973a57260cb2069c5114c69",
+  "generatedAt": "2026-12-22T19:45:24.403Z",
+  "upstreamMetadataUrl": "https://raw.githubusercontent.com/ControlNet/wt-data-project.data/2b766db62817d2adbde0640d760950e8156a515c/metadata.json",
+  "upstreamCommit": "2b766db62817d2adbde0640d760950e8156a515c",
+  "upstreamMetadataSha256": "c8c407f48e13a48aa2f02f360b7d76c084811709d93d7bf95086953d5fc26ce0",
   "snapshots": [
     {
-      "date": "2026-11-18",
-      "url": "https://raw.githubusercontent.com/ControlNet/wt-data-project.data/928d9fc13446df68b4acdf1b001f15ec610681c6/joined/2026-11-18.csv",
-      "sha256": "b109aef00aa9c3a9c38c963e1929a17f135e042233f030c6ed000342145b89ce",
-      "rows": 2581
-    },
-    {
-      "date": "2026-12-10",
-      "url": "https://raw.githubusercontent.com/ControlNet/wt-data-project.data/928d9fc13446df68b4acdf1b001f15ec610681c6/joined/2026-12-10.csv",
-      "sha256": "017bab9077180ce021811d42ad99c7b4053733d2311372f4943f1f3c47937730",
+      "date": "2026-11-21",
+      "url": "https://raw.githubusercontent.com/ControlNet/wt-data-project.data/2b766db62817d2adbde0640d760950e8156a515c/joined/2026-11-21.csv",
+      "sha256": "5984e6e10ed5a14a000a5e110e7b7c40e6c2b00804e1fac1453e2cd6604e319b",
       "rows": 2586
     },
     {
-      "date": "2026-12-16",
-      "url": "https://raw.githubusercontent.com/ControlNet/wt-data-project.data/928d9fc13446df68b4acdf1b001f15ec610681c6/joined/2026-12-16.csv",
-      "sha256": "8dc1569c4b5df882eba839e21d046c52d32c9986df874f8625d12153f6a7c782",
+      "date": "2026-12-13",
+      "url": "https://raw.githubusercontent.com/ControlNet/wt-data-project.data/2b766db62817d2adbde0640d760950e8156a515c/joined/2026-12-13.csv",
+      "sha256": "fb183bc138df4e0b6afad42621c93d8740e35725a9d615714e80e488f850069f",
       "rows": 2586
     },
     {
       "date": "2026-12-19",
-      "url": "https://raw.githubusercontent.com/ControlNet/wt-data-project.data/928d9fc13446df68b4acdf1b001f15ec610681c6/joined/2026-12-19.csv",
+      "url": "https://raw.githubusercontent.com/ControlNet/wt-data-project.data/2b766db62817d2adbde0640d760950e8156a515c/joined/2026-12-19.csv",
       "sha256": "caf00517e84f60838b4617418d92540c9380b041f933c8658ca6f24b83635af8",
+      "rows": 2586
+    },
+    {
+      "date": "2026-12-22",
+      "url": "https://raw.githubusercontent.com/ControlNet/wt-data-project.data/2b766db62817d2adbde0640d760950e8156a515c/joined/2026-12-22.csv",
+      "sha256": "e57b9effe999efac7d91b60bf7322a6696ffcaa5fab7382923266d47589e748e",
       "rows": 2586
     }
   ],
@@ -34,12 +34,12 @@
   "forkRepo": "https://github.com/zeoce/wt-data-project.web",
   "latestJoined": {
     "type": "joined",
-    "date": "2026-12-19",
-    "path": "https://raw.githubusercontent.com/ControlNet/wt-data-project.data/928d9fc13446df68b4acdf1b001f15ec610681c6/joined/2026-12-19.csv"
+    "date": "2026-12-22",
+    "path": "https://raw.githubusercontent.com/ControlNet/wt-data-project.data/2b766db62817d2adbde0640d760950e8156a515c/joined/2026-12-22.csv"
   },
   "trendDates": {
-    "d1": "2026-12-16",
-    "d7": "2026-12-10",
-    "d30": "2026-11-18"
+    "d1": "2026-12-19",
+    "d7": "2026-12-13",
+    "d30": "2026-11-21"
   }
 }
